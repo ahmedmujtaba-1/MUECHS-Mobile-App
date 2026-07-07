@@ -1,0 +1,6 @@
+{
+  "name": "Housing Society",
+  "description": "A comprehensive Housing Society Management System for managers, residents, and guards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
